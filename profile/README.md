@@ -25,7 +25,7 @@ Specs are Markdown with Liquid, changed through commits and pull requests like t
 
 - [setup-testspace](https://github.com/testspace-com/setup-testspace): the GitHub Action that installs and configures the Testspace client ([Marketplace](https://github.com/marketplace/actions/testspace-setup-cli))
 - [cypress-xml-reporter](https://github.com/testspace-com/cypress-xml-reporter): a JUnit XML reporter for Cypress with screenshots, videos and logs
-- [demo](https://github.com/testspace-com/demo): an example of manual tests kept in GitHub
+- [demo](https://github.com/testspace-com/demo): an example of manual tests kept in GitHub, run in Testspace as the public [testspace-com:demo](https://testspace-com.testspace.com/projects/testspace-com:demo) Project
 - [example-cypress.xml.reporter](https://github.com/testspace-com/example-cypress.xml.reporter) and [example-jest.puppeteer.screenshots](https://github.com/testspace-com/example-jest.puppeteer.screenshots): examples for the Cypress and Jest guides
 - [support](https://github.com/testspace-com/support): questions, bugs and feature requests
 
